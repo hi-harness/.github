@@ -2,31 +2,19 @@
 
 **Make room for creative work.**
 
-We are the hi harness team from the Enterprise Intelligence Department at Xiaohongshu. We build open-source AI tools to help people spend less time managing work and more time creating.
+We build hi harness, an open-source project that helps your AI agent follow through on the goals you care about.
 
-## Why we build
+## Why we built it
 
-AI agents are becoming increasingly capable, but most still rely on humans to initiate tasks, provide context, and follow up on progress.
+A project keeps moving after you close the chat. A teammate changes a deadline, a blocker gets resolved, and a decision you made last week matters again. We wanted an assistant that could pick up where you left off without making you piece the story back together.
 
-We want to change that.
+## How it works
 
-We believe AI agents should not only execute tasks, but also understand what matters to you, stay aware of changes, and proactively move things forward.
+With hi harness, you can give Codex, Pi, or OpenClaw a goal that spans weeks.
 
-## What we build
+> Every Friday, draft a team update from our project messages. Put the decisions I need to make at the top.
 
-hi harness turns your existing AI agent into a proactive personal assistant.
+hi harness keeps track of the goal and your preferences across conversations. As messages arrive from the sources you connect, your agent can update the plan. On Friday, it uses that context to draft the report.
 
-- **Stay connected.** Keep up with messages, emails, documents, and other sources of information.
-
-- **Remember what matters.** Build a lasting understanding of your work, preferences, and context.
-
-- **Follow through.** Track goals, monitor progress, and take action without waiting for another prompt.
-
-- **Bring your own agent.** Keep using the AI agents and tools you already know.
-
-Our goal is simple: let AI take care of routine work, so people can focus on what they do best — creating.
-
-## Connect with us
-
-[Website](https://hi-harness.xiaohongshu.com/) · [Documentation](https://hi-harness.xiaohongshu.com/docs/) · [X](https://x.com/hi_harness) · [Contact](mailto:hi.harness.official@gmail.com)
+[Website](https://hi-harness.xiaohongshu.com/) · [Documentation](https://hi-harness.xiaohongshu.com/?page=docs%2Findex.html) · [X](https://x.com/hi_harness) · [Contact](mailto:hi.harness.official@gmail.com)
 
