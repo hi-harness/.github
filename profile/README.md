@@ -28,5 +28,5 @@ Our goal is simple: let AI take care of routine work, so people can focus on wha
 
 ## Connect with us
 
-[Website](https://hi-harness.xiaohongshu.com/) · [Documentation](https://hi-harness.xiaohongshu.com/docs/) · [X](https://x.com/hi_harness) · [Contact](mailto:hi.harness.official@gmail.com)
+[Website](https://hi-harness.xiaohongshu.com/) · [Documentation](https://hi-harness.xiaohongshu.com/docs/) · [X](https://x.com/hi_harness_x) · [Contact](mailto:hi.harness.official@gmail.com)
 
